@@ -2,5 +2,25 @@
   "schema": 1,
   "generatedAt": "2026-11-22T00:00:00Z",
   "generator": "bpsim-workshop",
-  "packs": []
+  "packs": [
+    {
+      "id": "7c1e4a92-3d6f-5b81-9a04-2e8f7c6d1b35",
+      "name": "BPLE 内置关卡",
+      "author": "bpsim",
+      "version": "1.0.0",
+      "summary": "把原本随游戏分发的 274 个 BPLE 内置关卡（index.json / levels / contraptions / textures / prefabs.json）剥离成可选 Mod。启用后由 ModLevels.SetBuiltInRoot 把关卡数据根目录指向本 Mod 自带的 BpsimLevels 目录，并在 Mod 面板提供「打开关卡」入口；禁用或卸载后，游戏文件里不再含任何关卡数据，关卡引擎常驻但无关卡可打开。宿主右上角常驻「关卡」按钮已移除。",
+      "size": 24550343,
+      "sha256": "b6eeaed828376f25b102992de97589ed8c1b133714c3e5e9272746952d3664b1",
+      "url": "https://raw.githubusercontent.com/aeclic/bpsim-workshop/main/packs/7c1e4a92-3d6f-5b81-9a04-2e8f7c6d1b35-1.0.0.zip",
+      "affectsSimulation": true,
+      "multiplayerSafe": false,
+      "requiresScript": true,
+      "contentType": "addon",
+      "bpVersion": "bple",
+      "avatarUrl": "https://raw.githubusercontent.com/aeclic/bpsim-workshop/main/packs/7c1e4a92-3d6f-5b81-9a04-2e8f7c6d1b35-1.0.0.avatar.png",
+      "devId": "12366175",
+      "componentCode": "2978681",
+      "delete": { "algo": "pbkdf2-sha256", "iterations": 100000, "salt": "c4d2b07ed7a8845efbe3c31dc5e3c8de", "hash": "57d08da69d31e42c026037e21d37eba64dc505c97d29a981145b983ee0225d86" }
+    }
+]
 }
