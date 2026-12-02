@@ -70,6 +70,22 @@
       "contentType": "addon",
       "bpVersion": "bple",
       "componentCode": "15389112"
+    },
+    {
+      "id": "b7f3c1d2-5a4e-4c9b-9d1f-2e6a8c0b4d71",
+      "name": "烟雾弹",
+      "author": "DSH",
+      "version": "5.0.0",
+      "summary": "TNT 变体「烟雾弹」v5.0：参数范围全面放开。爆炸后残骸保留、烟雾跟随残骸，可自定义大小、单团寿命、释放总时长、间隔、团数、散布、透明度、渲染排序与 Z 坐标。",
+      "size": 12205,
+      "sha256": "5b71b34cd54edf6582b0a21c46e7d89c3314d0558f48fab27f8a997b6591c51d",
+      "url": "https://raw.githubusercontent.com/aeclic/bpsim-workshop/main/packs/b7f3c1d2-5a4e-4c9b-9d1f-2e6a8c0b4d71-5.0.0.zip",
+      "affectsSimulation": true,
+      "multiplayerSafe": false,
+      "requiresScript": true,
+      "contentType": "addon",
+      "bpVersion": "bple",
+      "componentCode": "8292308"
     }
 ]
 }
