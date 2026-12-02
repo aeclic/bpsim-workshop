@@ -21,6 +21,23 @@
       "devId": "12366175",
       "componentCode": "2978681",
       "delete": { "algo": "pbkdf2-sha256", "iterations": 100000, "salt": "c4d2b07ed7a8845efbe3c31dc5e3c8de", "hash": "57d08da69d31e42c026037e21d37eba64dc505c97d29a981145b983ee0225d86" }
+    },
+    {
+      "id": "TEST_4807",
+      "name": "TEST",
+      "author": "1",
+      "version": "1.0.0",
+      "summary": "",
+      "size": 365,
+      "sha256": "f82a53cd2ba77b20c2e19f7e13db27da525b457d981d527c33b217ec66c5e8cf",
+      "url": "https://raw.githubusercontent.com/aeclic/bpsim-workshop/main/packs/TEST_4807-1.0.0.zip",
+      "affectsSimulation": true,
+      "multiplayerSafe": false,
+      "requiresScript": false,
+      "contentType": "save",
+      "bpVersion": "bple,bpss,bprc,bpir",
+      "componentCode": "3604925",
+      "save": { "version": "BPSim", "level": "Empty", "format": "json" }
     }
 ]
 }
