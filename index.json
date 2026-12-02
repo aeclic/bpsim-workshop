@@ -54,6 +54,22 @@
       "contentType": "addon",
       "bpVersion": "bple",
       "componentCode": "1737625"
+    },
+    {
+      "id": "3f1d7a52-9c4b-4e2a-b6d8-7a0c5e9f1b23",
+      "name": "菜单优化",
+      "author": "DSH/1N5AN3",
+      "version": "1.9.3",
+      "summary": "原生部件属性菜单增强：可拖动与透明度、背景毛玻璃模糊、加宽滑块、统一字号、数字键盘、按型号/材质隔离的修改继承，以及全组件中文标签。",
+      "size": 88666,
+      "sha256": "57b3b4d88492cfbfa5a07590a2d519fb85e1e807e6c2520b5ea507b503f2b480",
+      "url": "https://raw.githubusercontent.com/aeclic/bpsim-workshop/main/packs/3f1d7a52-9c4b-4e2a-b6d8-7a0c5e9f1b23-1.9.3.zip",
+      "affectsSimulation": true,
+      "multiplayerSafe": false,
+      "requiresScript": true,
+      "contentType": "addon",
+      "bpVersion": "bple",
+      "componentCode": "15389112"
     }
 ]
 }
