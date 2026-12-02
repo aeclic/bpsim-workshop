@@ -1,0 +1,16 @@
+{
+  "id": "c9a3e8f1-4d72-4a6b-9f18-27182b51a001",
+  "name": "AI Agent 桥接mod (MCP)",
+  "author": "AEDscol",
+  "devId": "12366175",
+  "version": "1.0.0",
+  "file": "c9a3e8f1-4d72-4a6b-9f18-27182b51a001-1.0.0.zip",
+  "summary": "给aiagent的 外置 AI Agent 控制mod(兼容 PC 与 Android 发行版):提供原生 Streamable HTTP MCP 载具建造与物理模拟遥测闭环、指令系统与 DebugConsole 报错/Mod 调试工具。",
+  "affectsSimulation": true,
+  "multiplayerSafe": false,
+  "bpVersion": "bple",
+  "contentType": "addon",
+  "cover": "cover.png",
+  "authorAvatar": "avatar.png",
+  "delete": { "algo": "pbkdf2-sha256", "iterations": 100000, "salt": "14179ce44044b9b2365dfcae3c3ba2a9", "hash": "12ea1d693f926a19a3bc04d5e200f4e09666a441b794d51c1bd4b5dec996d991" }
+}
