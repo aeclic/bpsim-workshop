@@ -1,0 +1,12 @@
+{
+  "id": "TEST_4807",
+  "name": "TEST",
+  "author": "1",
+  "version": "1.0.0",
+  "file": "TEST_4807-1.0.0.zip",
+  "affectsSimulation": true,
+  "multiplayerSafe": false,
+  "bpVersion": "bple,bpss,bprc,bpir",
+  "contentType": "save",
+  "save": { "version": "BPSim", "level": "Empty", "format": "json" }
+}
