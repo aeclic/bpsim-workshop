@@ -86,6 +86,26 @@
       "contentType": "addon",
       "bpVersion": "bple",
       "componentCode": "8292308"
+    },
+    {
+      "id": "c9a3e8f1-4d72-4a6b-9f18-27182b51a001",
+      "name": "AI Agent 桥接mod (MCP)",
+      "author": "AEDscol",
+      "version": "1.0.0",
+      "summary": "给aiagent的 外置 AI Agent 控制mod(兼容 PC 与 Android 发行版):提供原生 Streamable HTTP MCP 载具建造与物理模拟遥测闭环、指令系统与 DebugConsole 报错/Mod 调试工具。",
+      "size": 51958,
+      "sha256": "ddbf163b217a43f0993ef5ff2272b027d93a97ab0a76f765ba1c95fa7794221f",
+      "url": "https://raw.githubusercontent.com/aeclic/bpsim-workshop/main/packs/c9a3e8f1-4d72-4a6b-9f18-27182b51a001-1.0.0.zip",
+      "affectsSimulation": true,
+      "multiplayerSafe": false,
+      "requiresScript": true,
+      "contentType": "addon",
+      "bpVersion": "bple",
+      "coverUrl": "https://raw.githubusercontent.com/aeclic/bpsim-workshop/main/packs/c9a3e8f1-4d72-4a6b-9f18-27182b51a001-1.0.0.png",
+      "avatarUrl": "https://raw.githubusercontent.com/aeclic/bpsim-workshop/main/packs/c9a3e8f1-4d72-4a6b-9f18-27182b51a001-1.0.0.avatar.png",
+      "devId": "12366175",
+      "componentCode": "14075494",
+      "delete": { "algo": "pbkdf2-sha256", "iterations": 100000, "salt": "14179ce44044b9b2365dfcae3c3ba2a9", "hash": "12ea1d693f926a19a3bc04d5e200f4e09666a441b794d51c1bd4b5dec996d991" }
     }
 ]
 }
