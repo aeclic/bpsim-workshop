@@ -1,0 +1,12 @@
+{
+  "id": "8c4e2b91-6d3f-4a77-9e15-2b8f0c6d4a31",
+  "name": "毛玻璃美化包",
+  "author": "DSH/1N5AN3",
+  "version": "1.0.0",
+  "file": "8c4e2b91-6d3f-4a77-9e15-2b8f0c6d4a31-1.0.0.zip",
+  "summary": "给游戏内各弹窗菜单背后加毛玻璃模糊：独立小相机抓帧 + 多重降/升采样，不依赖自定义 shader。可在「毛玻璃」面板里开关、调档位和采样参数。",
+  "affectsSimulation": true,
+  "multiplayerSafe": false,
+  "bpVersion": "bple",
+  "contentType": "addon"
+}
