@@ -1,0 +1,16 @@
+{
+  "id": "a7d4c2e9-8f13-4b5a-9e61-3c9f1d82b002",
+  "name": "BpsimCowork BPsim的游戏内agent",
+  "author": "AEDscol",
+  "devId": "12366175",
+  "version": "1.0.0",
+  "file": "a7d4c2e9-8f13-4b5a-9e61-3c9f1d82b002-1.0.0.zip",
+  "summary": "基于tuanjie cowork插件开发的 webview端aiagent,通过mcp和游戏连接以用于调试。前置要求mcp插件。",
+  "affectsSimulation": true,
+  "multiplayerSafe": false,
+  "bpVersion": "bple,bpss,bprc,bpir",
+  "contentType": "addon",
+  "cover": "cover.png",
+  "authorAvatar": "avatar.png",
+  "delete": { "algo": "pbkdf2-sha256", "iterations": 100000, "salt": "45bae83020c85af63d13025833a098ed", "hash": "6beb0da9f872421d7d353fa3d92d7d745f11e0bfba0610016949f7e902f67589" }
+}
