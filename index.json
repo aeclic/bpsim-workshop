@@ -106,6 +106,26 @@
       "devId": "12366175",
       "componentCode": "14075494",
       "delete": { "algo": "pbkdf2-sha256", "iterations": 100000, "salt": "14179ce44044b9b2365dfcae3c3ba2a9", "hash": "12ea1d693f926a19a3bc04d5e200f4e09666a441b794d51c1bd4b5dec996d991" }
+    },
+    {
+      "id": "a7d4c2e9-8f13-4b5a-9e61-3c9f1d82b002",
+      "name": "BpsimCowork BPsim的游戏内agent",
+      "author": "AEDscol",
+      "version": "1.0.0",
+      "summary": "基于tuanjie cowork插件开发的 webview端aiagent,通过mcp和游戏连接以用于调试。前置要求mcp插件。",
+      "size": 100482,
+      "sha256": "1f2fed2c291bbd7ecad25a29a6d197202d3b3407de100063f1708ebce841ab4d",
+      "url": "https://raw.githubusercontent.com/aeclic/bpsim-workshop/main/packs/a7d4c2e9-8f13-4b5a-9e61-3c9f1d82b002-1.0.0.zip",
+      "affectsSimulation": true,
+      "multiplayerSafe": false,
+      "requiresScript": true,
+      "contentType": "addon",
+      "bpVersion": "bple,bpss,bprc,bpir",
+      "coverUrl": "https://raw.githubusercontent.com/aeclic/bpsim-workshop/main/packs/a7d4c2e9-8f13-4b5a-9e61-3c9f1d82b002-1.0.0.png",
+      "avatarUrl": "https://raw.githubusercontent.com/aeclic/bpsim-workshop/main/packs/a7d4c2e9-8f13-4b5a-9e61-3c9f1d82b002-1.0.0.avatar.png",
+      "devId": "12366175",
+      "componentCode": "12328792",
+      "delete": { "algo": "pbkdf2-sha256", "iterations": 100000, "salt": "45bae83020c85af63d13025833a098ed", "hash": "6beb0da9f872421d7d353fa3d92d7d745f11e0bfba0610016949f7e902f67589" }
     }
 ]
 }
