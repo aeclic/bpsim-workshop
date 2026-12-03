@@ -126,6 +126,22 @@
       "devId": "12366175",
       "componentCode": "12328792",
       "delete": { "algo": "pbkdf2-sha256", "iterations": 100000, "salt": "45bae83020c85af63d13025833a098ed", "hash": "6beb0da9f872421d7d353fa3d92d7d745f11e0bfba0610016949f7e902f67589" }
+    },
+    {
+      "id": "7f91b007-eb67-4c02-b334-bbc28ba58bcb",
+      "name": "热量系统·试行版",
+      "author": "DSH/1N_5AN3",
+      "version": "0.1",
+      "summary": "独立热力学系统(正常版):维护一张全局温度场,统一处理散热、遮蔽染色(橙红→白热)、烧断焊缝、烧没/熔穿、受热形变与燃烧特效。材质差异(木/金属/沙袋/气球/炸药/木盒/铁盒);热量传导按接触、焊接连通块与容器关系传;TNT 爆炸改现实热辐射公式(一格 = 1 m³ TNT,当量按爆炸半径三次方折算),机炮按 30 mm 高爆弹当量(可开关游戏倍率)。受热件会热胀/塌陷/被爆炸压瘪(方向绑定作用力角度,冷却后保留形变);带分段耗时与自适应降档。别的 Mod(如激光)调 Add/AddAt 加热即可。\nTNT有BUG,目前一颗的效果比多颗要好,后面修。",
+      "size": 266987,
+      "sha256": "7f36ae2a303993c2b8657f0e84859028fbc897c50d019f0a34f0d96777e62341",
+      "url": "https://raw.githubusercontent.com/aeclic/bpsim-workshop/main/packs/7f91b007-eb67-4c02-b334-bbc28ba58bcb-0.1.zip",
+      "affectsSimulation": true,
+      "multiplayerSafe": false,
+      "requiresScript": true,
+      "contentType": "addon",
+      "bpVersion": "bple",
+      "componentCode": "10120787"
     }
 ]
 }
