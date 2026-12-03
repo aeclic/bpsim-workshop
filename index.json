@@ -158,6 +158,22 @@
       "contentType": "addon",
       "bpVersion": "bple",
       "componentCode": "1860887"
+    },
+    {
+      "id": "c7e1b0d4-3f6a-4b8e-9d2c-5a1f8e7b3c44",
+      "name": "激光发射器 v1",
+      "author": "DSH/1N5AN3",
+      "version": "1.0",
+      "summary": "激光发射器:光组件有余电时不受激光热(核光盾 Type 4 除外,核光盾不抽电、照常红热);抽电走灯组 Deficit;默认隐藏调试信息。需要热量系统 Mod。\n\n光交互不完善,等后续改进。",
+      "size": 77181,
+      "sha256": "9ebd5ae0107d4e832faccb642d9a40d86e576a856032c0a1d950b2c5b4c2b615",
+      "url": "https://raw.githubusercontent.com/aeclic/bpsim-workshop/main/packs/c7e1b0d4-3f6a-4b8e-9d2c-5a1f8e7b3c44-1.0.zip",
+      "affectsSimulation": true,
+      "multiplayerSafe": false,
+      "requiresScript": true,
+      "contentType": "addon",
+      "bpVersion": "bple",
+      "componentCode": "1929654"
     }
 ]
 }
