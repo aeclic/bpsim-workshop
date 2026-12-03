@@ -1,0 +1,12 @@
+{
+  "id": "81015a14-42c1-48d9-a9f1-15a89231eda9",
+  "name": "核弹",
+  "author": "DSH/1N5AN3",
+  "version": "1.0",
+  "file": "81015a14-42c1-48d9-a9f1-15a89231eda9-1.0.zip",
+  "summary": "在 TNT 分类下新增部件「核弹」和「EMP炸弹」。三层结算(中心汽化 / 高温带 / 行进冲击波)+ 延迟第二道冲击波;蘑菇云(茎 + 锅盖伞盖 + 腰部烟带 + 地面云,收场沉降与淡出)、闪光/黑白滤镜/高光/白环/顿帧/震屏、盖革+耳鸣+分层音量;高温与持续散热接入「热量系统」;爆炸瞬间放出电磁脉冲烧毁电路、停转动力件、废掉核能TNT",
+  "affectsSimulation": true,
+  "multiplayerSafe": false,
+  "bpVersion": "bple",
+  "contentType": "addon"
+}
