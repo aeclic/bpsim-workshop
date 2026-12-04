@@ -174,6 +174,26 @@
       "contentType": "addon",
       "bpVersion": "bple",
       "componentCode": "1929654"
+    },
+    {
+      "id": "b7e5c310-6a94-4d28-9f11-8c3e4b2a1000",
+      "name": "活塞机械门(可用于新部件范例参考)",
+      "author": "bpsim-AEDscol",
+      "version": "1.0.1",
+      "summary": "外置部件范例 Mod:演示新部件类型注册(ModParts/ModPartRegistry)、新部件按钮与滑块注册(ModPartButtons)以及高性能池化音频接口(ModAudio)。参考 活塞,分为后端底座(三向连接)与前端活塞头(顶端可连接并推拉部件),未伸长时 1×1,共 5 个变种(1/2/4/8 格与 0.1~8 格可调)。",
+      "size": 79522,
+      "sha256": "7bc1f225adec0e00e12f25bd74568fe49994b73ad85244b6893d27f9e940b407",
+      "url": "https://raw.githubusercontent.com/aeclic/bpsim-workshop/main/packs/b7e5c310-6a94-4d28-9f11-8c3e4b2a1000-1.0.1.zip",
+      "affectsSimulation": true,
+      "multiplayerSafe": false,
+      "requiresScript": true,
+      "contentType": "addon",
+      "bpVersion": "bple,bpss,bprc,bpir",
+      "coverUrl": "https://raw.githubusercontent.com/aeclic/bpsim-workshop/main/packs/b7e5c310-6a94-4d28-9f11-8c3e4b2a1000-1.0.1.png",
+      "avatarUrl": "https://raw.githubusercontent.com/aeclic/bpsim-workshop/main/packs/b7e5c310-6a94-4d28-9f11-8c3e4b2a1000-1.0.1.avatar.png",
+      "devId": "12366175",
+      "componentCode": "15155381",
+      "delete": { "algo": "pbkdf2-sha256", "iterations": 100000, "salt": "80c1bc8b3eeaa1a91c4638750fb4bf34", "hash": "df2af4d8cd70a5c25dae213758ae69be2d1e7c61b509ffff7af5816ab6ed6f37" }
     }
 ]
 }
