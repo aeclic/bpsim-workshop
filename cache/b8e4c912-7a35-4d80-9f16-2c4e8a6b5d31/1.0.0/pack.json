@@ -1,0 +1,16 @@
+{
+  "id": "b8e4c912-7a35-4d80-9f16-2c4e8a6b5d31",
+  "name": "热量系统附属:增强火焰与冰冻效果",
+  "author": "Antigravity-bpsim",
+  "devId": "12366175",
+  "version": "1.0.0",
+  "file": "b8e4c912-7a35-4d80-9f16-2c4e8a6b5d31-1.0.0.zip",
+  "summary": "热量系统（HeatSystem）附属 Mod：将 RoverCraft 2（RCr2 1.4.0）部件材质的冰冻着色器效果（_FrozenTexture = freeze_overlay + _FrozenPower 冰晶生长）应用到所有受冷却、温度低于环境温度的拼装部件上。支持多图集轮廓严格裁切、逐件独立结霜强度、热成像自动隐藏，并可选替代原版简单蓝色遮蔽。需要同时启用「热量系统」。",
+  "affectsSimulation": true,
+  "multiplayerSafe": false,
+  "bpVersion": "bple",
+  "contentType": "addon",
+  "cover": "cover.png",
+  "authorAvatar": "avatar.png",
+  "delete": { "algo": "pbkdf2-sha256", "iterations": 100000, "salt": "ccfdcd49c41ef2e312f5b0198e542910", "hash": "ee0055fd9f1eea0a9e06e178d0b855ea37a2661b0e97e439d50224d906079842" }
+}
