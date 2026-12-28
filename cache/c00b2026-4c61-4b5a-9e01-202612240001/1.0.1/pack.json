@@ -1,0 +1,16 @@
+{
+  "id": "c00b2026-4c61-4b5a-9e01-202612240001",
+  "name": "联机协作 (Co-op)",
+  "author": "katie / bpsimF",
+  "devId": "12366175",
+  "version": "1.0.1",
+  "file": "c00b2026-4c61-4b5a-9e01-202612240001-1.0.1.zip",
+  "summary": "由 BPLE co-op addon 移植并融合 Bad Piggies Online v1.7.5 稳定性机制（分片快照、死区与字节预算物理同步、TNT 冷却防刷、部件上限、昵称与聊天）的 bpsim 联机 Mod。支持官方授权邀请码中继（wss://gameapi.liquid-cat.top）与直连 TCP/WebSocket。",
+  "affectsSimulation": true,
+  "multiplayerSafe": false,
+  "bpVersion": "bple,bpss,bprc,bpir",
+  "contentType": "addon",
+  "cover": "cover.png",
+  "authorAvatar": "avatar.png",
+  "delete": { "algo": "pbkdf2-sha256", "iterations": 100000, "salt": "96d29faf601b4c731ef6354c6522626d", "hash": "4a631c9c6752c0d0b805a8f177131f8c7183eed36feaa2f6b1bba45132404983" }
+}
